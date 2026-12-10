@@ -99,6 +99,19 @@ Adds an optional Guild Quest tab with verified objective progress, a default 90%
 
 Automatic tool discovery now supplements the label band with bounded gold-bar/character-box searches, reads difficult merged numeric fields and fixes quote handling in OCR rows. The crafting timer behavior is retained. See [release readiness](docs/RELEASE-READINESS.md) for evidence and limits.
 
+**Live demos:** <https://bindlez.github.io/bdo-vision/> · **Source:** you are here.
+The demos use sample data. They do not read your screen or touch game memory.
+
+## Run the app on Windows
+
+```bat
+INSTALL.bat        :: install the Python dependencies once
+RUN.bat            :: start the native app and the planner
+```
+
+`BUILD-EXE.bat` builds a single folder to copy to another PC. The tests need
+Python: `python -m pytest tests`. The desktop build needs .NET 10.
+
 ## Previous candidate: 1.12.0-rc.3
 
 Also shares background game-window discovery for five seconds while rechecking identity and coverage each time. Foreground game detection remains immediate. Unchanged Silver tables and disabled buttons avoid redundant UI updates. No extra process or dependency is added.
