@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDO Vision — demos</title>
+<style>
+  :root { --bg:#0b0a10; --surface:#15131e; --line:#393047; --text:#faf7ff; --muted:#b1a8c2; --accent:#a879f1; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 "Segoe UI",system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+  h1 { font-size:30px; margin:0 0 6px; }
+  p.lede { color:var(--muted); margin:0 0 28px; }
+  ul { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+  li { background:var(--surface); border:1px solid var(--line); border-radius:10px; }
+  a { display:block; padding:14px 18px; color:var(--text); text-decoration:none; }
+  a:hover { border-color:var(--accent); }
+  a strong { display:block; font-size:16px; }
+  a span { color:var(--muted); font-size:13px; }
+  footer { margin-top:28px; color:var(--muted); font-size:12px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>BDO Vision — demos</h1>
+  <p class="lede">Static pages from the BDO Vision project. They use sample data and
+    do not connect to the game, read your screen or touch game memory.</p>
+
+  <ul>
+    <li><a href="bdo-vision-overview-demo.html"><strong>Product overview</strong><span>What the tool is and what each tab does</span></a></li>
+    <li><a href="bdo-vision-demo.html"><strong>First look</strong><span>The companion overlay</span></a></li>
+    <li><a href="bdo-vision-overlay-demo.html"><strong>Overlay layouts</strong><span>How the overlay sits on the game window</span></a></li>
+    <li><a href="bdo-vision-crafting-demo.html"><strong>Crafting planner</strong><span>Recipes, buy trees and a dated market snapshot</span></a></li>
+    <li><a href="bdo-vision-cooking-demo.html"><strong>Cooking planner</strong><span>Recipes, substitutions and profit</span></a></li>
+    <li><a href="bdo-vision-cp-demo.html"><strong>CP Intelligence</strong><span>EXP curves, deployments and break-even</span></a></li>
+    <li><a href="bdo-vision-weight-demo.html"><strong>Weight and inventory</strong><span>What fits, what goes to the warehouse</span></a></li>
+    <li><a href="bdo-vision-big-drops-demo.html"><strong>Big Drops</strong><span>A local trophy journal with synthetic data</span></a></li>
+    <li><a href="bdo-vision-simulator-demo.html"><strong>Simulator</strong><span>What-if runs without the game</span></a></li>
+    <li><a href="bdo-vision-roadmap-demo.html"><strong>Roadmap</strong><span>What is next</span></a></li>
+    <li><a href="bdo-vision-project-paper.html"><strong>Project paper</strong><span>The design, the measurements and the limits</span></a></li>
+    <li><a href="vision-idea-desk.html"><strong>Idea desk</strong><span>Notes and sketches</span></a></li>
+  </ul>
+
+  <footer>
+    Source: <a href="https://github.com/bindlez/bdo-vision" style="display:inline;padding:0">github.com/bindlez/bdo-vision</a>.
+    Sample data only. No live OCR on this site.
+  </footer>
+</main>
+</body>
+</html>
