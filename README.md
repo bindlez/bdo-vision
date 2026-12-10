@@ -8,6 +8,19 @@ snapshots enables optional weight capture. Icon names and item stacks are curren
 unknown. Planning calculations reuse the website; keep its companion tab open.
 See [the test guide](docs/COMPANION-TEST.md).
 
+**Live demos:** <https://bindlez.github.io/bdo-vision/> — sample data only.
+The demos do not read your screen and do not touch game memory.
+
+## Run it on Windows
+
+```bat
+INSTALL.bat        :: install the Python dependencies once
+RUN.bat            :: start the app and the planner
+```
+
+`BUILD-EXE.bat` builds a folder you can copy to another PC. The tests need
+Python: `python -m pytest tests`.
+
 The **crafting desk** exposes overview and ingredients without nested menus, with
 one-click access to weight, production, costs/tax and graphs. The Windows companion
 keeps every original page accessible through visible destination buttons.
@@ -98,19 +111,6 @@ Focused gold-heading recovery handles the live near-complete widget as well as t
 Adds an optional Guild Quest tab with verified objective progress, a default 90% warning, completion alert, recent observed pace and persisted alert state. Default widget discovery needs no selection; a custom area supports moved layouts. Hidden/unreadable objectives retain last verified values. No guild credit is inferred from loot. See [Guild Quest](docs/GUILD-QUEST.md).
 
 Automatic tool discovery now supplements the label band with bounded gold-bar/character-box searches, reads difficult merged numeric fields and fixes quote handling in OCR rows. The crafting timer behavior is retained. See [release readiness](docs/RELEASE-READINESS.md) for evidence and limits.
-
-**Live demos:** <https://bindlez.github.io/bdo-vision/> · **Source:** you are here.
-The demos use sample data. They do not read your screen or touch game memory.
-
-## Run the app on Windows
-
-```bat
-INSTALL.bat        :: install the Python dependencies once
-RUN.bat            :: start the native app and the planner
-```
-
-`BUILD-EXE.bat` builds a single folder to copy to another PC. The tests need
-Python: `python -m pytest tests`. The desktop build needs .NET 10.
 
 ## Previous candidate: 1.12.0-rc.3
 
